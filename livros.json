@@ -1,0 +1,26 @@
+[
+    {
+        "tituloLivro": "os vingadores",
+        "autor": "stan lee",
+        "anoPublicacao": 2025,
+        "quantidade": 67
+    },
+    {
+        "tituloLivro": "batman",
+        "autor": "frank miller",
+        "anoPublicacao": 2025,
+        "quantidade": 10000
+    },
+    {
+        "tituloLivro": "elvis",
+        "autor": "Baz lurhman",
+        "anoPublicacao": 2025,
+        "quantidade": 67
+    },
+    {
+        "tituloLivro": "man in the mirror",
+        "autor": "michael jackson",
+        "anoPublicacao": 2025,
+        "quantidade": 10000
+    }
+]
